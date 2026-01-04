@@ -1,0 +1,1060 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAYS OF GLORY PRIMARY SCHOOL | Quality Education</title>
+    
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-red: #d6302e;
+            --maroon: #4b1e2b;
+            --cream-bg: #f3e9dd;
+            --gold: #ffc107;
+            --uganda-black: #000000;
+            --uganda-yellow: #ffd100;
+            --uganda-red: #d6302e;
+            --uganda-green: #009639;
+        }
+        
+        body {
+            font-family: 'Merriweather', serif;
+            background-color: var(--cream-bg);
+            color: #333;
+            scroll-behavior: smooth;
+        }
+        
+        h1, h2, h3, h4, h5, h6, .navbar-brand {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+        }
+        
+        .btn-primary {
+            background-color: var(--primary-red);
+            border-color: var(--primary-red);
+            padding: 10px 25px;
+            font-weight: 500;
+        }
+        
+        .btn-primary:hover {
+            background-color: #b52624;
+            border-color: #b52624;
+        }
+        
+        .bg-primary {
+            background-color: var(--primary-red) !important;
+        }
+        
+        .text-primary {
+            color: var(--primary-red) !important;
+        }
+        
+        .bg-maroon {
+            background-color: var(--maroon);
+        }
+        
+        .uganda-stripe {
+            height: 8px;
+            background: linear-gradient(to right, var(--uganda-black) 25%, var(--uganda-yellow) 25%, var(--uganda-yellow) 50%, var(--uganda-red) 50%, var(--uganda-red) 75%, var(--uganda-green) 75%);
+        }
+        
+        .hero-section {
+            min-height: 100vh;
+            position: relative;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+        }
+        
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            z-index: -1;
+        }
+        
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: -1;
+        }
+        
+        .hero-content {
+            z-index: 1;
+            color: white;
+        }
+        
+        .school-name {
+            font-size: 4.5rem;
+            font-weight: 700;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+            color: var(--gold);
+        }
+        
+        .motto {
+            font-size: 1.8rem;
+            margin-bottom: 2rem;
+            text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+        }
+        
+        .unique-badge {
+            background-color: var(--maroon);
+            color: white;
+            font-size: 1.2rem;
+            padding: 10px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            margin-bottom: 20px;
+        }
+        
+        .section-padding {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            position: relative;
+            margin-bottom: 3rem;
+            padding-bottom: 1rem;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background-color: var(--primary-red);
+        }
+        
+        .card {
+            border: none;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            border-radius: 12px;
+            overflow: hidden;
+            height: 100%;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--primary-red);
+            margin-bottom: 1rem;
+        }
+        
+        .pocket-friendly {
+            background-color: var(--uganda-green);
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-top: 30px;
+            text-align: center;
+        }
+        
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 3px #999;
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+            }
+        }
+        
+        .navbar {
+            background-color: var(--maroon) !important;
+            transition: all 0.3s ease;
+        }
+        
+        .navbar.scrolled {
+            background-color: var(--maroon) !important;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .navbar-brand {
+            font-size: 1.8rem;
+            font-weight: 700;
+        }
+        
+        .nav-link {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 500;
+            margin: 0 10px;
+            color: white !important;
+        }
+        
+        .nav-link:hover, .nav-link.active {
+            color: var(--gold) !important;
+        }
+        
+        .contact-info {
+            background-color: var(--maroon);
+            color: white;
+            padding: 15px 0;
+        }
+        
+        .contact-info a {
+            color: white;
+            text-decoration: none;
+        }
+        
+        .footer {
+            background-color: #2a1821;
+            color: white;
+            padding: 40px 0 20px;
+        }
+        
+        .footer a {
+            color: #ddd;
+            text-decoration: none;
+        }
+        
+        .footer a:hover {
+            color: white;
+        }
+        
+        .gallery-item {
+            margin-bottom: 30px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .gallery-item:hover {
+            transform: scale(1.03);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+        
+        .location-card {
+            background-color: var(--maroon);
+            color: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin-top: 20px;
+        }
+        
+        .apply-badge {
+            background-color: var(--primary-red);
+            color: white;
+            font-size: 1.5rem;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .apply-badge:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            color: white;
+        }
+        
+        .admission-feature {
+            border-left: 4px solid var(--primary-red);
+            padding-left: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .glory-text {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            color: var(--maroon);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        @media (max-width: 768px) {
+            .school-name {
+                font-size: 3rem;
+            }
+            
+            .motto {
+                font-size: 1.4rem;
+            }
+            
+            .hero-bg {
+                background-attachment: scroll;
+            }
+            
+            .whatsapp-float {
+                width: 50px;
+                height: 50px;
+                bottom: 20px;
+                right: 20px;
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Uganda Stripe -->
+    <div class="uganda-stripe"></div>
+    
+    <!-- Contact Info Bar -->
+    <div class="contact-info">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <span><i class="fas fa-map-marker-alt me-2"></i> Behind St. Gabriel Church - Kiganda</span>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <span><i class="fas fa-phone me-2"></i> 
+                        <a href="tel:0774358857">0774358857</a> | 
+                        <a href="tel:0752578565">0752578565</a> | 
+                        <a href="tel:0782199475">0782199475</a>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home"><span class="glory-text">DAYS OF GLORY</span> PRIMARY SCHOOL</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#unique">What Makes Us Unique</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#admissions">Admissions</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#programs">Programs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#location">Location</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link apply-badge" href="#admissions">Apply Now!</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="school-name mb-3">DAYS OF GLORY</h1>
+                    <h2 class="mb-4" style="color: white;">PRIMARY SCHOOL</h2>
+                    <p class="motto">Day and Boarding School</p>
+                    <div class="unique-badge">Rooted in the Fear of the Lord</div>
+                    <br>
+                    <a href="#admissions" class="apply-badge">Admissions Open!</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-6 mx-auto text-center">
+                    <h2 class="section-title">About Our School</h2>
+                    <p class="lead">A premier educational institution dedicated to nurturing young minds in a God-fearing environment.</p>
+                </div>
+            </div>
+            <div class="row mb-5">
+                <div class="col-lg-6 mb-4" data-aos="fade-right">
+                    <h3>Our Story</h3>
+                    <p>DAYS OF GLORY PRIMARY SCHOOL has been established to provide quality education rooted in Christian values. We believe in providing a holistic learning environment that fosters academic excellence, spiritual growth, and character development.</p>
+                    <p>Our school offers both day and boarding facilities to cater to the diverse needs of our students and parents. From Baby Class to Primary Seven, we provide a comprehensive educational journey.</p>
+                </div>
+                <div class="col-lg-6 mb-4" data-aos="fade-left">
+                    <div class="card">
+                        <div class="card-body p-4">
+                            <h3 class="card-title">Quick Facts</h3>
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><i class="fas fa-check text-primary me-2"></i> Day and Boarding School</li>
+                                <li class="mb-2"><i class="fas fa-check text-primary me-2"></i> Baby Class to Primary Seven (P.7)</li>
+                                <li class="mb-2"><i class="fas fa-check text-primary me-2"></i> Rooted in Christian Values</li>
+                                <li class="mb-2"><i class="fas fa-check text-primary me-2"></i> Professional and Caring Teachers</li>
+                                <li class="mb-2"><i class="fas fa-check text-primary me-2"></i> Talent Development Programs</li>
+                                <li class="mb-2"><i class="fas fa-check text-primary me-2"></i> Outstanding Academic Results</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- What Makes Us Unique Section -->
+    <section id="unique" class="section-padding bg-light">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-6 mx-auto text-center">
+                    <h2 class="section-title">What Makes Us Unique</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="0">
+                    <div class="card h-100 text-center p-4">
+                        <div class="card-body">
+                            <div class="feature-icon">
+                                <i class="fas fa-church"></i>
+                            </div>
+                            <h3 class="card-title">Rooted in Faith</h3>
+                            <p class="card-text">Our foundation is built on the fear of the Lord. We integrate Christian values into our curriculum and daily activities to develop morally upright students.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card h-100 text-center p-4">
+                        <div class="card-body">
+                            <div class="feature-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <h3 class="card-title">Academic Excellence</h3>
+                            <p class="card-text">We consistently produce outstanding academic results through dedicated teaching, modern methods, and a supportive learning environment.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card h-100 text-center p-4">
+                        <div class="card-body">
+                            <div class="feature-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h3 class="card-title">Talent Development</h3>
+                            <p class="card-text">We nurture talents in Sports, Music, Dance and Drama (MDD), and leadership to ensure holistic development of every child.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-4">
+                <div class="col-md-6 mb-4" data-aos="fade-right">
+                    <div class="card h-100">
+                        <div class="card-body p-4">
+                            <h3 class="card-title">Professional Teachers</h3>
+                            <p class="card-text">Our staff consists of qualified, experienced, and caring educators who are passionate about nurturing young minds. We maintain a low student-teacher ratio to ensure personalized attention.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-primary me-2"></i> Highly qualified teaching staff</li>
+                                <li><i class="fas fa-check text-primary me-2"></i> Continuous professional development</li>
+                                <li><i class="fas fa-check text-primary me-2"></i> Caring and supportive environment</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4" data-aos="fade-left">
+                    <div class="card h-100">
+                        <div class="card-body p-4">
+                            <h3 class="card-title">Comprehensive Programs</h3>
+                            <p class="card-text">From Baby Class to Primary Seven, we offer a complete educational journey with age-appropriate curriculum and activities.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-primary me-2"></i> Early Childhood Education (Baby Class)</li>
+                                <li><i class="fas fa-check text-primary me-2"></i> Lower Primary (P1-P3)</li>
+                                <li><i class="fas fa-check text-primary me-2"></i> Upper Primary (P4-P7)</li>
+                                <li><i class="fas fa-check text-primary me-2"></i> Boarding Facilities Available</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Admissions Section -->
+    <section id="admissions" class="section-padding">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-6 mx-auto text-center">
+                    <h2 class="section-title">Admissions</h2>
+                    <p>Begin your child's journey to excellence with us</p>
+                </div>
+            </div>
+            
+            <div class="row mb-5">
+                <div class="col-md-8 mx-auto">
+                    <div class="card">
+                        <div class="card-body p-5">
+                            <h3 class="card-title text-center mb-4">Why Choose Days of Glory?</h3>
+                            <div class="row">
+                                <div class="col-md-6 mb-4">
+                                    <div class="admission-feature">
+                                        <h4>Outstanding Results</h4>
+                                        <p>Consistently excellent performance in national examinations</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-4">
+                                    <div class="admission-feature">
+                                        <h4>Talent Development</h4>
+                                        <p>Comprehensive programs in Sports, MDD, and leadership</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-4">
+                                    <div class="admission-feature">
+                                        <h4>Professional Teachers</h4>
+                                        <p>Qualified, experienced and caring teaching staff</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-4">
+                                    <div class="admission-feature">
+                                        <h4>Christian Foundation</h4>
+                                        <p>Education rooted in the fear of the Lord</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-6 mb-4" data-aos="fade-right">
+                    <div class="card h-100">
+                        <div class="card-body p-4">
+                            <h3 class="card-title">Admission Requirements</h3>
+                            <ul>
+                                <li>Completed application form</li>
+                                <li>Birth certificate (copy)</li>
+                                <li>Previous school reports (if applicable)</li>
+                                <li>Passport-sized photographs (4)</li>
+                                <li>Immunization records</li>
+                                <li>Medical examination report</li>
+                                <li>Transfer letter (for transferring students)</li>
+                            </ul>
+                            <div class="mt-4">
+                                <h5>Boarding Requirements:</h5>
+                                <ul>
+                                    <li>Bedding (sheets, blanket, pillow)</li>
+                                    <li>Personal toiletries</li>
+                                    <li>School uniform (specified by school)</li>
+                                    <li>Casual wear for weekends</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4" data-aos="fade-left">
+                    <div class="card h-100">
+                        <div class="card-body p-4">
+                            <h3 class="card-title">Fee Structure (Annual)</h3>
+                            <div class="table-responsive">
+                                <table class="table table-striped">
+                                    <thead>
+                                        <tr>
+                                            <th>Program</th>
+                                            <th>Day School</th>
+                                            <th>Boarding</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Baby Class - Top Class</td>
+                                            <td>800,000 UGX</td>
+                                            <td>1,500,000 UGX</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Primary 1-3</td>
+                                            <td>900,000 UGX</td>
+                                            <td>1,700,000 UGX</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Primary 4-7</td>
+                                            <td>1,000,000 UGX</td>
+                                            <td>1,900,000 UGX</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <p class="text-muted">* Fees include tuition, meals (for boarders), and basic learning materials. Additional charges may apply for specific activities.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-4">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="pocket-friendly">
+                        <h3 class="mb-3">Quality Education at a Pocket-Friendly Cost</h3>
+                        <p class="lead">We believe every child deserves access to quality education. Our fees are structured to be affordable while maintaining high standards.</p>
+                        <a href="#contact" class="btn btn-light btn-lg mt-3">Contact Us for Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Programs Section -->
+    <section id="programs" class="section-padding bg-light">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-6 mx-auto text-center">
+                    <h2 class="section-title">Our Programs</h2>
+                    <p>Comprehensive education from Baby Class to Primary Seven</p>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-4 mb-4" data-aos="fade-up">
+                    <div class="card h-100">
+                        <div class="card-body p-4 text-center">
+                            <div class="feature-icon">
+                                <i class="fas fa-baby"></i>
+                            </div>
+                            <h3 class="card-title">Early Childhood</h3>
+                            <p class="card-text">Baby Class, Middle Class, and Top Class programs designed to develop foundational skills through play-based learning.</p>
+                            <ul class="list-unstyled text-start">
+                                <li><i class="fas fa-check text-primary me-2"></i> Age-appropriate activities</li>
+                                <li><i class="fas fa-check text-primary me-2"></i> Social and emotional development</li>
+                                <li><i class="fas fa-check text-primary me-2"></i> Early literacy and numeracy</li>
+                                <li><i class="fas fa-check text-primary me-2"></i> Creative arts and music</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card h-100">
+                        <div class="card-body p-4 text-center">
+                            <div class="feature-icon">
+                                <i class="fas fa-book-open"></i>
+                            </div>
+                            <h3 class="card-title">Primary Education</h3>
+                            <p class="card-text">Comprehensive Primary 1 to Primary 7 curriculum aligned with national standards and enhanced with practical learning.</p>
+                            <ul class="list-unstyled text-start">
+                                <li><i class="fas fa-check text-primary me-2"></i> Core academic subjects</li>
+                                <li><i class="fas fa-check text-primary me-2"></i> Science and technology</li>
+                                <li><i class="fas fa-check text-primary me-2"></i> Social studies and languages</li>
+                                <li><i class="fas fa-check text-primary me-2"></i> Christian religious education</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card h-100">
+                        <div class="card-body p-4 text-center">
+                            <div class="feature-icon">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <h3 class="card-title">Talent Development</h3>
+                            <p class="card-text">Specialized programs to nurture student talents and interests beyond the classroom.</p>
+                            <ul class="list-unstyled text-start">
+                                <li><i class="fas fa-check text-primary me-2"></i> Sports (Football, Athletics, Netball)</li>
+                                <li><i class="fas fa-check text-primary me-2"></i> Music, Dance and Drama (MDD)</li>
+                                <li><i class="fas fa-check text-primary me-2"></i> Leadership and public speaking</li>
+                                <li><i class="fas fa-check text-primary me-2"></i> Creative arts and crafts</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-12" data-aos="fade-up">
+                    <div class="card">
+                        <div class="card-body p-4">
+                            <h3 class="card-title text-center mb-4">Boarding Facilities</h3>
+                            <div class="row">
+                                <div class="col-md-4 text-center mb-3">
+                                    <i class="fas fa-bed fa-2x text-primary mb-2"></i>
+                                    <h5>Comfortable Accommodation</h5>
+                                    <p>Safe and comfortable dormitories with proper supervision</p>
+                                </div>
+                                <div class="col-md-4 text-center mb-3">
+                                    <i class="fas fa-utensils fa-2x text-primary mb-2"></i>
+                                    <h5>Balanced Meals</h5>
+                                    <p>Nutritious and balanced meals prepared in a hygienic kitchen</p>
+                                </div>
+                                <div class="col-md-4 text-center mb-3">
+                                    <i class="fas fa-book-reader fa-2x text-primary mb-2"></i>
+                                    <h5>Study Support</h5>
+                                    <p>Supervised prep time and academic support in evenings</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Location Section -->
+    <section id="location" class="section-padding">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-6 mx-auto text-center">
+                    <h2 class="section-title">Our Location</h2>
+                    <p>Find us at our convenient location</p>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-6 mb-4" data-aos="fade-right">
+                    <div class="location-card">
+                        <h3 class="mb-4"><i class="fas fa-map-marker-alt me-2"></i> How to Find Us</h3>
+                        <h4 class="mb-3">Located Behind St. Gabriel Church - Kiganda</h4>
+                        <p class="lead">Just after Square Garden or Behind Beta Clinic</p>
+                        
+                        <div class="mt-4">
+                            <h5>Landmarks:</h5>
+                            <ul>
+                                <li>Behind St. Gabriel Church, Kiganda</li>
+                                <li>Just after Square Garden</li>
+                                <li>Behind Beta Clinic</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="mt-4">
+                            <h5>Transport:</h5>
+                            <p>Easily accessible by public and private transport. Ample parking available for parents and visitors.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6 mb-4" data-aos="fade-left">
+                    <div class="card h-100">
+                        <div class="card-body p-0">
+                            <div class="embed-responsive embed-responsive-21by9">
+                                <iframe 
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63876.58847526913!2d32.610461549999995!3d0.34752539999999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177dbc0e6fb7b3ef%3A0xb293d470e2a2c8b2!2sBusiika!5e0!3m2!1sen!2sug!4v1699372372460!5m2!1sen!2sug" 
+                                    width="100%" 
+                                    height="400" 
+                                    style="border:0;" 
+                                    allowfullscreen="" 
+                                    loading="lazy" 
+                                    referrerpolicy="no-referrer-when-downgrade">
+                                </iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="card bg-primary text-white">
+                        <div class="card-body p-5">
+                            <h3 class="card-title">Come and Experience Quality Education!</h3>
+                            <p class="card-text">Visit our campus to see our facilities, meet our staff, and learn more about our programs. We welcome prospective parents and students for tours during school hours.</p>
+                            <a href="#contact" class="btn btn-light btn-lg mt-3">Schedule a Visit</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding bg-light">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-6 mx-auto text-center">
+                    <h2 class="section-title">Contact Us</h2>
+                    <p>Get in touch for admissions, inquiries, or school tours</p>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-8 mb-4" data-aos="fade-right">
+                    <div class="card">
+                        <div class="card-body p-4">
+                            <h3 class="card-title mb-4">Send us a Message</h3>
+                            <form id="contactForm">
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="name" class="form-label">Your Name</label>
+                                        <input type="text" class="form-control" id="name" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="email" class="form-label">Email Address</label>
+                                        <input type="email" class="form-control" id="email" required>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="phone" class="form-label">Phone Number</label>
+                                    <input type="tel" class="form-control" id="phone" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="subject" class="form-label">Subject</label>
+                                    <select class="form-control" id="subject" required>
+                                        <option value="">Select a subject</option>
+                                        <option value="Admissions">Admissions Inquiry</option>
+                                        <option value="School Tour">Schedule School Tour</option>
+                                        <option value="Fees">Fee Structure Inquiry</option>
+                                        <option value="Boarding">Boarding Information</option>
+                                        <option value="Other">Other Inquiry</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Message</label>
+                                    <textarea class="form-control" id="message" rows="5" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 mb-4" data-aos="fade-left">
+                    <div class="card">
+                        <div class="card-body p-4">
+                            <h3 class="card-title mb-4">Contact Information</h3>
+                            <div class="d-flex mb-4">
+                                <i class="fas fa-map-marker-alt text-primary me-3 mt-1"></i>
+                                <div>
+                                    <h5>Address</h5>
+                                    <p>Behind St. Gabriel Church - Kiganda<br>Just after Square Garden or Behind Beta Clinic</p>
+                                </div>
+                            </div>
+                            <div class="d-flex mb-4">
+                                <i class="fas fa-phone text-primary me-3 mt-1"></i>
+                                <div>
+                                    <h5>Phone Numbers</h5>
+                                    <p>
+                                        <a href="tel:0774358857">0774358857</a><br>
+                                        <a href="tel:0752578565">0752578565</a><br>
+                                        <a href="tel:0782199475">0782199475</a>
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="d-flex mb-4">
+                                <i class="fas fa-envelope text-primary me-3 mt-1"></i>
+                                <div>
+                                    <h5>Email</h5>
+                                    <p><a href="mailto:info@daysofgloryschool.ug">info@daysofgloryschool.ug</a></p>
+                                </div>
+                            </div>
+                            <div class="d-flex">
+                                <i class="fas fa-clock text-primary me-3 mt-1"></i>
+                                <div>
+                                    <h5>School Hours</h5>
+                                    <p>Monday - Friday: 7:30 AM - 5:00 PM<br>Saturday: 8:00 AM - 1:00 PM<br>Sunday: Boarding students only</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h3><span class="glory-text">DAYS OF GLORY</span> PRIMARY SCHOOL</h3>
+                    <p class="mt-3">Day and Boarding School</p>
+                    <p>Behind St. Gabriel Church - Kiganda<br>Just after Square Garden or Behind Beta Clinic</p>
+                    <div class="mt-3">
+                        <a href="#" class="me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#unique">What Makes Us Unique</a></li>
+                        <li><a href="#admissions">Admissions</a></li>
+                        <li><a href="#location">Location</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Contact Info</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-map-marker-alt me-2"></i> Behind St. Gabriel Church - Kiganda</li>
+                        <li><i class="fas fa-phone me-2"></i> 0774358857</li>
+                        <li><i class="fas fa-phone me-2"></i> 0752578565</li>
+                        <li><i class="fas fa-phone me-2"></i> 0782199475</li>
+                        <li><i class="fas fa-envelope me-2"></i> info@daysofgloryschool.ug</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>School Programs</h5>
+                    <ul class="list-unstyled">
+                        <li>Baby Class to Primary 7</li>
+                        <li>Day and Boarding Facilities</li>
+                        <li>Sports and Talent Development</li>
+                        <li>Music, Dance and Drama (MDD)</li>
+                        <li>Leadership Training</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="mt-4">
+            <div class="row">
+                <div class="col-md-6">
+                    <p>&copy; 2023 DAYS OF GLORY PRIMARY SCHOOL. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p>Rooted in the Fear of the Lord</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/256774358857" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    
+    <!-- Custom JS -->
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+        
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+        
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Update active nav link on scroll
+        window.addEventListener('scroll', function() {
+            let current = '';
+            const sections = document.querySelectorAll('section');
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if(scrollY >= (sectionTop - 100)) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('active');
+                if(link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+        
+        // Contact form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            Swal.fire({
+                title: 'Message Sent!',
+                text: 'Thank you for your message. We will get back to you soon.',
+                icon: 'success',
+                confirmButtonText: 'OK',
+                confirmButtonColor: '#d6302e'
+            });
+            
+            // Reset form
+            this.reset();
+        });
+        
+        // Mobile parallax fallback
+        if (window.innerWidth < 768) {
+            const parallaxSections = document.querySelectorAll('.parallax-section');
+            parallaxSections.forEach(section => {
+                section.style.backgroundAttachment = 'scroll';
+            });
+        }
+    </script>
+</body>
+</html>
